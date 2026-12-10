@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "workouts": [
+    {
+      "id": "tabata",
+      "productID": "com.myrberg.stackout.workout.tabata",
+      "title": "Tabata Classic",
+      "summary": "Four rounds of classic Tabata: 20 seconds all-out, 10 seconds rest, 8 times, with a minute's rest between rounds.",
+      "healthType": "hiit",
+      "blocks": [
+        {
+          "type": "warmUp",
+          "name": "Warm-up",
+          "seconds": 180
+        },
+        {
+          "type": "loop",
+          "name": "Tabata 1",
+          "laps": 8,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "Squat jumps",
+              "seconds": 20
+            }
+          ],
+          "restBetween": 10,
+          "restAfter": 60
+        },
+        {
+          "type": "loop",
+          "name": "Tabata 2",
+          "laps": 8,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "Push-ups",
+              "seconds": 20
+            }
+          ],
+          "restBetween": 10,
+          "restAfter": 60
+        },
+        {
+          "type": "loop",
+          "name": "Tabata 3",
+          "laps": 8,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "Mountain climbers",
+              "seconds": 20
+            }
+          ],
+          "restBetween": 10,
+          "restAfter": 60
+        },
+        {
+          "type": "loop",
+          "name": "Tabata 4",
+          "laps": 8,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "High knees",
+              "seconds": 20
+            }
+          ],
+          "restBetween": 10
+        },
+        {
+          "type": "coolDown",
+          "name": "Cool-down",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "hiit-40-20",
+      "productID": "com.myrberg.stackout.workout.hiit4020",
+      "title": "HIIT 40/20",
+      "summary": "Three rounds of five exercises: 40 seconds of work and 20 seconds of rest, with a minute's break between rounds.",
+      "healthType": "hiit",
+      "blocks": [
+        {
+          "type": "warmUp",
+          "name": "Warm-up",
+          "seconds": 180
+        },
+        {
+          "type": "loop",
+          "name": "Rounds",
+          "laps": 3,
+          "blocks": [
+            {
+              "type": "loop",
+              "name": "Round",
+              "laps": 1,
+              "blocks": [
+                {
+                  "type": "exercise",
+                  "name": "Burpees",
+                  "seconds": 40
+                },
+                {
+                  "type": "exercise",
+                  "name": "Jump squats",
+                  "seconds": 40
+                },
+                {
+                  "type": "exercise",
+                  "name": "Plank jacks",
+                  "seconds": 40
+                },
+                {
+                  "type": "exercise",
+                  "name": "Skater jumps",
+                  "seconds": 40
+                },
+                {
+                  "type": "exercise",
+                  "name": "Mountain climbers",
+                  "seconds": 40
+                }
+              ],
+              "restBetween": 20
+            },
+            {
+              "type": "rest",
+              "name": "Round break",
+              "seconds": 60
+            }
+          ]
+        },
+        {
+          "type": "coolDown",
+          "name": "Cool-down",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "emom-12",
+      "productID": "com.myrberg.stackout.workout.emom12",
+      "title": "EMOM 12",
+      "summary": "Twelve minutes, a new exercise every minute: 40 seconds of work and 20 seconds of rest, rotating three exercises.",
+      "healthType": "crossTraining",
+      "blocks": [
+        {
+          "type": "warmUp",
+          "name": "Warm-up",
+          "seconds": 120
+        },
+        {
+          "type": "loop",
+          "name": "EMOM",
+          "laps": 4,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "Jump squats",
+              "seconds": 40
+            },
+            {
+              "type": "exercise",
+              "name": "Push-ups",
+              "seconds": 40
+            },
+            {
+              "type": "exercise",
+              "name": "Sit-ups",
+              "seconds": 40
+            }
+          ],
+          "restBetween": 20
+        },
+        {
+          "type": "coolDown",
+          "name": "Cool-down",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "core-10",
+      "productID": "com.myrberg.stackout.workout.core10",
+      "title": "Core 10",
+      "summary": "Ten minutes for your core: five exercises, 45 seconds on and 15 seconds off, two laps.",
+      "healthType": "coreTraining",
+      "blocks": [
+        {
+          "type": "loop",
+          "name": "Core",
+          "laps": 2,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "Plank",
+              "seconds": 45
+            },
+            {
+              "type": "exercise",
+              "name": "Dead bug",
+              "seconds": 45
+            },
+            {
+              "type": "exercise",
+              "name": "Bicycle crunches",
+              "seconds": 45
+            },
+            {
+              "type": "exercise",
+              "name": "Side plank",
+              "seconds": 45
+            },
+            {
+              "type": "exercise",
+              "name": "Hollow hold",
+              "seconds": 45
+            }
+          ],
+          "restBetween": 15
+        }
+      ]
+    },
+    {
+      "id": "beginner-15",
+      "productID": "com.myrberg.stackout.workout.beginner15",
+      "title": "Beginner 15",
+      "summary": "A gentle full-body start: six easy exercises, 30 seconds of work and 30 seconds of rest, two laps.",
+      "healthType": "functionalStrength",
+      "blocks": [
+        {
+          "type": "warmUp",
+          "name": "Warm-up",
+          "seconds": 120
+        },
+        {
+          "type": "loop",
+          "name": "Full body",
+          "laps": 2,
+          "blocks": [
+            {
+              "type": "exercise",
+              "name": "Bodyweight squats",
+              "seconds": 30
+            },
+            {
+              "type": "exercise",
+              "name": "Knee push-ups",
+              "seconds": 30
+            },
+            {
+              "type": "exercise",
+              "name": "Glute bridges",
+              "seconds": 30
+            },
+            {
+              "type": "exercise",
+              "name": "Reverse lunges",
+              "seconds": 30
+            },
+            {
+              "type": "exercise",
+              "name": "Bird dog",
+              "seconds": 30
+            },
+            {
+              "type": "exercise",
+              "name": "Plank",
+              "seconds": 30
+            }
+          ],
+          "restBetween": 30
+        },
+        {
+          "type": "coolDown",
+          "name": "Cool-down",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "stretch-mobility",
+      "productID": "com.myrberg.stackout.workout.mobility",
+      "title": "Stretch & Mobility",
+      "summary": "Ten minutes of easy stretches and mobility moves, one minute each, with no rest in between.",
+      "healthType": "flexibility",
+      "blocks": [
+        {
+          "type": "exercise",
+          "name": "Neck rolls",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Shoulder circles",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Cat-cow",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "World's greatest stretch, left",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "World's greatest stretch, right",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Hip flexor stretch, left",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Hip flexor stretch, right",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Hamstring stretch",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Child's pose",
+          "seconds": 60
+        },
+        {
+          "type": "exercise",
+          "name": "Deep squat hold",
+          "seconds": 60
+        }
+      ]
+    }
+  ]
+}
